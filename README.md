@@ -61,7 +61,7 @@ Estimates are linear probability models with fixed effects, survey weights and s
 
 ## Licence
 
-Code: MIT (see LICENSE). Result tables and figures: CC BY 4.0.
+Code: MIT (see LICENSE). Result tables and figures: CC BY 4.0 (see LICENSE-tables.md).
 
 ## Citation
 
