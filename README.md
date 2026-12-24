@@ -50,8 +50,6 @@ Each script names the files it reads.
 
 ## Running
 
-From the `paper2` folder:
-
 ```
 Rscript code/R/run_all.R
 python code/build_supplementary_data.py tables supplementary/Supplementary_Data_1.xlsx
