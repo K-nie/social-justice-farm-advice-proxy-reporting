@@ -1,0 +1,47 @@
+{
+  "table0": {
+    "id": "1",
+    "title": "Table 1. Surveys, samples and recipient lists.",
+    "head": ["Country, round", "Adults", "Households", "Respondent known (% of adults)", "Woman answered (% of households)", "ID slots per source", "Source entries", "IDs per entry"],
+    "rows": [
+      ["Nigeria 2012/13", "10,415", "2,931", "6.0", "34.0", "4", "391", "1.37"],
+      ["Nigeria 2015/16", "10,486", "2,867", "6.2", "52.9", "4", "521", "1.32"],
+      ["Nigeria 2018/19", "12,792", "3,872", "100.0", "25.3", "6", "799", "1.13"],
+      ["Nigeria 2023/24", "14,180", "3,952", "87.5", "26.1", "3", "646", "1.09"],
+      ["Malawi 2010", "3,330", "1,303", "97.5", "58.3", "4", "642", "1.24"],
+      ["Malawi 2013", "4,370", "1,593", "93.1", "59.3", "4", "1,553", "1.57"],
+      ["Malawi 2016", "4,862", "1,818", "99.8", "59.0", "4", "2,027", "1.38"],
+      ["Malawi 2019", "6,441", "2,339", "99.9", "65.1", "4", "1,576", "1.23"],
+      ["Uganda 2010/11", "7,094", "2,134", "–", "–", "4", "533", "1.46"],
+      ["Uganda 2011/12", "7,563", "2,196", "98.7", "56.3", "4", "664", "1.52"],
+      ["Uganda 2013/14", "7,468", "2,445", "98.5", "58.1", "4", "569", "1.49"],
+      ["Uganda 2018/19", "7,837", "2,619", "–", "–", "3", "246", "1.11"],
+      ["Tanzania 2019/20", "3,119", "1,087", "–", "–", "4", "80", "1.12"],
+      ["Ghana 2017/18", "7,145", "2,823", "100.0", "37.2", "–", "–", "–"]
+    ],
+    "note": "Adults aged 15 and over in farm households. Woman answered is survey-weighted among households with a recorded respondent. Source entries are sources with at least one member listed. IDs per entry for Malawi 2019 are 4.00 with the coding in the released data and 1.23 after filler codes were set to empty. Dashes mark rounds without a recorded respondent and, for the Ghana survey, which records household contact only, the recipient-list columns."
+  },
+  "table1": {
+    "id": "2",
+    "title": "Table 2. Change in household outcomes when a woman answered the plot questions (percentage points, 95% CI).",
+    "head": ["Outcome and design", "Nigeria", "Malawi", "Uganda"],
+    "rows": [
+      ["Wife minus husband reported", "", "", ""],
+      ["   Across households", "14.3 (10.4 to 18.1)", "23.9 (18.0 to 29.8)", "10.0 (6.2 to 13.9)"],
+      ["   Within households", "8.0 (0.5 to 15.5)", "20.8 (14.7 to 26.9)", "4.8 (0.4 to 9.1)"],
+      ["   Within households, never split", "", "20.8 (13.4 to 28.2)", ""],
+      ["   Change, man to woman", "9.0 (−4.2 to 22.1)", "16.3 (6.7 to 25.8)", "9.5 (−0.9 to 19.9)"],
+      ["   Change, woman to man", "−3.2 (−11.7 to 5.3)", "−17.1 (−28.3 to −6.0)", "0.0 (−10.0 to 10.0)"],
+      ["   Symmetric change toward a woman", "8.6 (1.2 to 16.0)", "17.5 (10.3 to 24.8)", "5.0 (−1.6 to 11.7)"],
+      ["Wife reported, within households", "0.7 (−5.4 to 6.8)", "11.5 (7.1 to 15.9)", "0.0 (−3.7 to 3.6)"],
+      ["Husband reported, within households", "−7.3 (−14.7 to 0.1)", "−9.3 (−13.9 to −4.7)", "−4.8 (−9.2 to −0.4)"],
+      ["Anyone in household reported", "", "", ""],
+      ["   Across households", "−6.2 (−10.5 to −1.8)", "−2.2 (−5.8 to 1.4)", "−4.6 (−9.4 to 0.2)"],
+      ["   Within households", "−5.4 (−12.8 to 2.0)", "−0.3 (−5.2 to 4.5)", "−3.8 (−8.5 to 0.8)"],
+      ["Household-rounds", "5,478", "4,813", "2,841"],
+      ["Households in two or more rounds", "2,177", "1,087", "747"],
+      ["Households whose respondent switched", "351", "796", "288"]
+    ],
+    "note": "Households with a male head and a wife. Wife minus husband is the difference in being reported as an advice recipient. Across households uses EA-by-round fixed effects. Within households uses household and round fixed effects and is identified from households whose respondent switched between a man and a woman across rounds. Change rows compare consecutive rounds with households whose respondent kept the same sex, with round-pair fixed effects and controls for changes in plot management, number of adults and, in Malawi, head absence. The symmetric row codes a switch to a woman as +1 and a switch to a man as −1. Survey weights. 95% intervals clustered by enumeration area."
+  }
+}

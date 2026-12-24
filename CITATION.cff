@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite them as below."
+title: "Proxy reporting shapes gender gaps in farm advice in four sub-Saharan African countries: code and result tables"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/K-nie/social-justice-farm-advice-proxy-reporting"
+authors:
+  - family-names: Narh-Madey
+    given-names: Benjamin
+    orcid: "https://orcid.org/0000-0002-6422-2521"
+    email: narhmadey@wisc.edu
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana; University of Wisconsin–Madison"
+  - family-names: Boateng
+    given-names: Eric
+    affiliation: "University of Wisconsin–Madison"
+  - family-names: Danso
+    given-names: Benjamin Aboagye
+    affiliation: "Akenten Appiah-Menka University of Skills Training and Entrepreneurial Development"
+  - family-names: Anipah
+    given-names: Caroline
+    affiliation: "University of Wisconsin–Madison"
+  - family-names: Yeboah
+    given-names: Enoch
+    affiliation: "University of Wisconsin–Madison"
+  - family-names: Larbi
+    given-names: Ernest Amanor
+    affiliation: "West Africa Centre for Crop Improvement, University of Ghana; Ministry of Food and Agriculture, Ghana"
+  - family-names: Komolafe
+    given-names: Ronke Justina
+    affiliation: "Federal University Oye-Ekiti"
+  - family-names: Von Abubakari
+    given-names: Fatimah
+    affiliation: "University of Cape Coast"
+keywords:
+  - agricultural extension
+  - proxy reporting
+  - gender
+  - household surveys
+  - sub-Saharan Africa

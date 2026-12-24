@@ -1,0 +1,17 @@
+# survey microdata and intermediate files are not shared
+data/
+data_processed/
+*.dta
+*.sav
+*.rds
+*.tif
+*.tif.gz
+# manuscript files and local work
+submission/
+reviews/
+_to_delete/
+*.docx
+*.pdf
+.Rhistory
+.RData
+.DS_Store

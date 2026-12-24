@@ -1,0 +1,49 @@
+term,est,se,n,G,nfe,spec,country,wave,coding
+female,-0.12383553004179633,0.01577711069299119,3181,100,1154,female vs male,Malawi,10,coding in the released data
+wife,-0.2183761012440732,0.022103105340179497,3181,100,1154,wife vs husband,Malawi,10,coding in the released data
+wife,-0.2932327827372907,0.029844560407291804,1400,93,496,"wife vs husband, man answered",Malawi,10,coding in the released data
+wife,-0.15377365576767021,0.032525555059334584,1683,97,624,"wife vs husband, woman answered",Malawi,10,coding in the released data
+female,-0.12383553004179633,0.01577711069299119,3181,100,1154,female vs male,Malawi,10,filler values removed
+wife,-0.2183761012440732,0.022103105340179497,3181,100,1154,wife vs husband,Malawi,10,filler values removed
+wife,-0.2932327827372907,0.029844560407291804,1400,93,496,"wife vs husband, man answered",Malawi,10,filler values removed
+wife,-0.15377365576767021,0.032525555059334584,1683,97,624,"wife vs husband, woman answered",Malawi,10,filler values removed
+female,-0.17560686468484582,0.01799892011931208,3181,100,1154,female vs male,Malawi,10,first-listed only
+wife,-0.29762586251455314,0.02640326478151193,3181,100,1154,wife vs husband,Malawi,10,first-listed only
+wife,-0.3847088649131853,0.03488297334801849,1400,93,496,"wife vs husband, man answered",Malawi,10,first-listed only
+wife,-0.21828304933175183,0.03538426108314256,1683,97,624,"wife vs husband, woman answered",Malawi,10,first-listed only
+female,-0.002294202512504404,0.018093847018262686,4214,103,1440,female vs male,Malawi,13,coding in the released data
+wife,-0.020803331408158918,0.021289787633066905,4214,103,1440,wife vs husband,Malawi,13,coding in the released data
+wife,-0.10291294523526787,0.03256392450463731,1674,101,571,"wife vs husband, man answered",Malawi,13,coding in the released data
+wife,0.05645632781344039,0.03269928615847249,2216,102,764,"wife vs husband, woman answered",Malawi,13,coding in the released data
+female,-0.002294202512504404,0.018093847018262686,4214,103,1440,female vs male,Malawi,13,filler values removed
+wife,-0.020803331408158918,0.021289787633066905,4214,103,1440,wife vs husband,Malawi,13,filler values removed
+wife,-0.10291294523526787,0.03256392450463731,1674,101,571,"wife vs husband, man answered",Malawi,13,filler values removed
+wife,0.05645632781344039,0.03269928615847249,2216,102,764,"wife vs husband, woman answered",Malawi,13,filler values removed
+female,-0.19108442970921052,0.022932458181012957,4214,103,1440,female vs male,Malawi,13,first-listed only
+wife,-0.3802127031019806,0.03117591261142474,4214,103,1440,wife vs husband,Malawi,13,first-listed only
+wife,-0.47974225062174214,0.04302974948134325,1674,101,571,"wife vs husband, man answered",Malawi,13,first-listed only
+wife,-0.28382739591239936,0.0445249176560833,2216,102,764,"wife vs husband, woman answered",Malawi,13,first-listed only
+female,0.038659711719221015,0.025051988139225285,4658,102,1614,female vs male,Malawi,16,coding in the released data
+wife,-6.807890337340406e-4,0.03613422004650397,4658,102,1614,wife vs husband,Malawi,16,coding in the released data
+wife,-0.2543108833328577,0.04720365255101055,2065,102,715,"wife vs husband, man answered",Malawi,16,coding in the released data
+wife,0.2701090329146463,0.04164652117862065,2551,102,885,"wife vs husband, woman answered",Malawi,16,coding in the released data
+female,0.038659711719221015,0.025051988139225285,4658,102,1614,female vs male,Malawi,16,filler values removed
+wife,-6.807890337340406e-4,0.03613422004650397,4658,102,1614,wife vs husband,Malawi,16,filler values removed
+wife,-0.2543108833328577,0.04720365255101055,2065,102,715,"wife vs husband, man answered",Malawi,16,filler values removed
+wife,0.2701090329146463,0.04164652117862065,2551,102,885,"wife vs husband, woman answered",Malawi,16,filler values removed
+female,-0.12768537444722275,0.028526681330008068,4658,102,1614,female vs male,Malawi,16,first-listed only
+wife,-0.30620322249818877,0.042922664629662946,4658,102,1614,wife vs husband,Malawi,16,first-listed only
+wife,-0.5656174617514793,0.045518827614184104,2065,102,715,"wife vs husband, man answered",Malawi,16,first-listed only
+wife,-0.03122048883431479,0.06050704778712287,2551,102,885,"wife vs husband, woman answered",Malawi,16,first-listed only
+female,0.1181297680056029,0.016259219164087978,6194,102,2092,female vs male,Malawi,19,coding in the released data
+wife,0.20286681417150268,0.017557346424335537,6194,102,2092,wife vs husband,Malawi,19,coding in the released data
+wife,0.13718187426934894,0.020737058027408026,2418,101,820,"wife vs husband, man answered",Malawi,19,coding in the released data
+wife,0.2637703432160584,0.024905704415367484,3746,102,1260,"wife vs husband, woman answered",Malawi,19,coding in the released data
+female,0.007294496519544706,0.017252635073117036,6194,102,2092,female vs male,Malawi,19,filler values removed
+wife,-0.03656350555563815,0.029197606722725897,6194,102,2092,wife vs husband,Malawi,19,filler values removed
+wife,-0.2275349488667161,0.03688645724742432,2418,101,820,"wife vs husband, man answered",Malawi,19,filler values removed
+wife,0.129779113519581,0.03641506619547861,3746,102,1260,"wife vs husband, woman answered",Malawi,19,filler values removed
+female,0.002136423386473571,0.01623181952206234,6194,102,2092,female vs male,Malawi,19,first-listed only
+wife,-0.06024271455398859,0.030154049781685923,6194,102,2092,wife vs husband,Malawi,19,first-listed only
+wife,-0.25559287324093083,0.03928900233130016,2418,101,820,"wife vs husband, man answered",Malawi,19,first-listed only
+wife,0.11077713141104098,0.03637959233515019,3746,102,1260,"wife vs husband, woman answered",Malawi,19,first-listed only

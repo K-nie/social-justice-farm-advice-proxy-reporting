@@ -1,0 +1,5 @@
+term,est,se,n,G,nfe,country,outcome,design
+resp_female,0.24808263348569462,0.027462206990669914,4713,103,279,Malawi,wife minus husband,enumerator FE
+resp_female,-0.018283584362446002,0.01506903042702149,4713,103,279,Malawi,anyone reported,enumerator FE
+m2w,0.1450094596213855,0.04420358321085044,2943,102,209,Malawi,change in wife minus husband,"change, later-round enumerator FE"
+w2m,-0.16762288960602642,0.054904802111762685,2943,102,209,Malawi,change in wife minus husband,"change, later-round enumerator FE"

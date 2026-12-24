@@ -1,0 +1,31 @@
+term,est,se,n,G,nfe,spec,country,wave,coding
+female,-0.0919790089407023,0.013472815020409378,10215,337,2731,female vs male,Nigeria,2012,coding in the released data
+wife,-0.1364813881751249,0.018786571138753597,10215,337,2731,wife vs husband,Nigeria,2012,coding in the released data
+wife,-0.1338951556133301,0.04664149634028041,420,78,104,"wife vs husband, man answered",Nigeria,2012,coding in the released data
+female,-0.07473137972365931,0.011504292119440292,10215,337,2731,female vs male,Nigeria,2012,first-listed only
+wife,-0.13783975911044527,0.02041993458669913,10215,337,2731,wife vs husband,Nigeria,2012,first-listed only
+wife,-0.08967272453016911,0.03443846755913,420,78,104,"wife vs husband, man answered",Nigeria,2012,first-listed only
+female,-0.12380021529785737,0.013481004365782921,10274,331,2655,female vs male,Nigeria,2015,coding in the released data
+wife,-0.1985987721048846,0.02115497214651173,10274,331,2655,wife vs husband,Nigeria,2015,coding in the released data
+wife,-0.1629001296256995,0.08167387454461554,274,52,65,"wife vs husband, man answered",Nigeria,2015,coding in the released data
+wife,-0.012430329364696858,0.03210186860106654,344,68,89,"wife vs husband, woman answered",Nigeria,2015,coding in the released data
+female,-0.09238981913342277,0.011007848361680905,10274,331,2655,female vs male,Nigeria,2015,first-listed only
+wife,-0.17087755680609845,0.019763735668340384,10274,331,2655,wife vs husband,Nigeria,2015,first-listed only
+wife,-0.13641498317293366,0.07612512429112817,274,52,65,"wife vs husband, man answered",Nigeria,2015,first-listed only
+wife,-0.06057857063884334,0.03793042905714646,344,68,89,"wife vs husband, woman answered",Nigeria,2015,first-listed only
+female,-0.1598681589932151,0.015574014779867449,12423,390,3503,female vs male,Nigeria,2018,coding in the released data
+wife,-0.26392312288103364,0.025213366723462048,12423,390,3503,wife vs husband,Nigeria,2018,coding in the released data
+wife,-0.30029840763993465,0.0269697356509454,9720,381,2675,"wife vs husband, man answered",Nigeria,2018,coding in the released data
+wife,-0.047622173270481495,0.026925818092136126,2700,289,827,"wife vs husband, woman answered",Nigeria,2018,coding in the released data
+female,-0.10325876479370949,0.013032879420956852,12423,390,3503,female vs male,Nigeria,2018,first-listed only
+wife,-0.17697521985780562,0.02068411858744662,12423,390,3503,wife vs husband,Nigeria,2018,first-listed only
+wife,-0.19840615006104148,0.022498969681887547,9720,381,2675,"wife vs husband, man answered",Nigeria,2018,first-listed only
+wife,-0.04327449533367639,0.02137686012459009,2700,289,827,"wife vs husband, woman answered",Nigeria,2018,first-listed only
+female,-0.13748433406230606,0.013866635235420942,13779,381,3551,female vs male,Nigeria,2023,coding in the released data
+wife,-0.2638414131422274,0.02480557511633446,13779,381,3551,wife vs husband,Nigeria,2023,coding in the released data
+wife,-0.3390057731945777,0.027632990325539515,9620,355,2362,"wife vs husband, man answered",Nigeria,2023,coding in the released data
+wife,0.016588276967598334,0.03609354510632355,2473,266,725,"wife vs husband, woman answered",Nigeria,2023,coding in the released data
+female,-0.08072208316797237,0.013397236156117907,13779,381,3551,female vs male,Nigeria,2023,first-listed only
+wife,-0.15868191992152186,0.02501659222121551,13779,381,3551,wife vs husband,Nigeria,2023,first-listed only
+wife,-0.19813533340543502,0.03002359515226474,9620,355,2362,"wife vs husband, man answered",Nigeria,2023,first-listed only
+wife,-0.035096944662784846,0.03572462018762304,2473,266,725,"wife vs husband, woman answered",Nigeria,2023,first-listed only

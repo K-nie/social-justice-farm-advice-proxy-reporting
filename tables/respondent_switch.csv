@@ -1,0 +1,175 @@
+term,est,se,n,G,nfe,country,outcome,design,n_hh_rounds,n_households,n_switchers
+resp_female,0.14260815863936321,0.019562941986764525,5478,395,766,Nigeria,wife minus husband,across households,5630,2177,351
+resp_female,-0.061612754704378395,0.022181243033370712,5478,395,766,Nigeria,anyone reported,across households,5630,2177,351
+resp_female,0.07979558632247866,0.03835643206147681,4404,348,2177,Nigeria,wife minus husband,within households,5630,2177,351
+resp_female,-0.05412094035638119,0.03793322101629735,4404,348,2177,Nigeria,anyone reported,within households,5630,2177,351
+resp_female,0.006906294073580331,0.031075218321180532,4404,348,2177,Nigeria,wife reported,within households,5630,2177,351
+resp_female,-0.07288929224889838,0.03757119066237526,4404,348,2177,Nigeria,husband reported,within households,5630,2177,351
+m2w,0.12075403807786005,0.06576392877446847,2206,347,3,Nigeria,change in wife minus husband,"change, no controls",NA,NA,NA
+w2m,-0.05436669342232864,0.042091616292452096,2206,347,3,Nigeria,change in wife minus husband,"change, no controls",NA,NA,NA
+m2w,0.0702423863691928,0.05337679706350109,2206,347,3,Nigeria,change in wife reported,"change, no controls",NA,NA,NA
+w2m,0.045287999480480574,0.0331902247067088,2206,347,3,Nigeria,change in wife reported,"change, no controls",NA,NA,NA
+m2w,-0.0505116517086675,0.06259963557346816,2206,347,3,Nigeria,change in husband reported,"change, no controls",NA,NA,NA
+w2m,0.09965469290280875,0.04446213341062172,2206,347,3,Nigeria,change in husband reported,"change, no controls",NA,NA,NA
+m2w,-0.0014047015250907083,0.06582326256226831,2206,347,3,Nigeria,change in anyone reported,"change, no controls",NA,NA,NA
+w2m,0.10381271759488969,0.047992814476382886,2206,347,3,Nigeria,change in anyone reported,"change, no controls",NA,NA,NA
+m2w,0.08951646470672764,0.06706501601229627,2206,347,3,Nigeria,change in wife minus husband,"change, household controls",NA,NA,NA
+w2m,-0.03217339989948974,0.04332163272391833,2206,347,3,Nigeria,change in wife minus husband,"change, household controls",NA,NA,NA
+d_wmgr,0.0581648288856083,0.03824250386193348,2206,347,3,Nigeria,change in wife minus husband,"change, household controls",NA,NA,NA
+d_hmgr,-0.09790742501319889,0.05086171916131227,2206,347,3,Nigeria,change in wife minus husband,"change, household controls",NA,NA,NA
+d_nad,0.012331624974233436,0.010892927732650215,2206,347,3,Nigeria,change in wife minus husband,"change, household controls",NA,NA,NA
+m2w,0.07616181678954548,0.055439044004604185,2206,347,3,Nigeria,change in wife reported,"change, household controls",NA,NA,NA
+w2m,0.042475567782404924,0.03483725448571783,2206,347,3,Nigeria,change in wife reported,"change, household controls",NA,NA,NA
+d_wmgr,3.044775324665315e-5,0.02528889931916296,2206,347,3,Nigeria,change in wife reported,"change, household controls",NA,NA,NA
+d_hmgr,0.03184875425530192,0.036984165528541196,2206,347,3,Nigeria,change in wife reported,"change, household controls",NA,NA,NA
+d_nad,-5.991247412422461e-4,0.0038458229353672945,2206,347,3,Nigeria,change in wife reported,"change, household controls",NA,NA,NA
+m2w,-0.013354647917182341,0.06488645351635884,2206,347,3,Nigeria,change in husband reported,"change, household controls",NA,NA,NA
+w2m,0.07464896768189457,0.046528475985314725,2206,347,3,Nigeria,change in husband reported,"change, household controls",NA,NA,NA
+d_wmgr,-0.05813438113236185,0.027853044343023797,2206,347,3,Nigeria,change in husband reported,"change, household controls",NA,NA,NA
+d_hmgr,0.1297561792685006,0.04613384363968551,2206,347,3,Nigeria,change in husband reported,"change, household controls",NA,NA,NA
+d_nad,-0.012930749715475634,0.010709444413044902,2206,347,3,Nigeria,change in husband reported,"change, household controls",NA,NA,NA
+m2w,0.036881355251076206,0.068397161678143,2206,347,3,Nigeria,change in anyone reported,"change, household controls",NA,NA,NA
+w2m,0.07793234870632805,0.05019711914662662,2206,347,3,Nigeria,change in anyone reported,"change, household controls",NA,NA,NA
+d_wmgr,-0.06273376804373562,0.03253446275942752,2206,347,3,Nigeria,change in anyone reported,"change, household controls",NA,NA,NA
+d_hmgr,0.12979672959820612,0.052900823161695934,2206,347,3,Nigeria,change in anyone reported,"change, household controls",NA,NA,NA
+d_nad,-0.012657363797285288,0.01111293019971933,2206,347,3,Nigeria,change in anyone reported,"change, household controls",NA,NA,NA
+m2w,0.12217317583870535,0.06677347914319721,1923,326,3,Nigeria,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+w2m,-0.06622717422005928,0.07127427583020306,283,167,3,Nigeria,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+resp_female,0.2388815199042469,0.029994096714075942,4813,102,402,Malawi,wife minus husband,across households,4815,1087,796
+resp_female,-0.021873298045436692,0.018373071882904487,4813,102,402,Malawi,anyone reported,across households,4815,1087,796
+resp_female,0.20796826647724578,0.03108813598436597,4568,102,1087,Malawi,wife minus husband,within households,4815,1087,796
+resp_female,-0.0031492548466450546,0.024813931673524105,4568,102,1087,Malawi,anyone reported,within households,4815,1087,796
+resp_female,0.11525903250641824,0.022419414274291175,4568,102,1087,Malawi,wife reported,within households,4815,1087,796
+resp_female,-0.09270923397082809,0.023544393830974196,4568,102,1087,Malawi,husband reported,within households,4815,1087,796
+resp_female,0.2079386146147689,0.037781723249737637,1346,98,407,Malawi,wife minus husband,"within households, never split",4815,1087,796
+m2w,0.17742836824276448,0.04904398209692532,3004,102,3,Malawi,change in wife minus husband,"change, no controls",NA,NA,NA
+w2m,-0.17315974468068945,0.057867987447735546,3004,102,3,Malawi,change in wife minus husband,"change, no controls",NA,NA,NA
+m2w,0.06350956838446226,0.03368213982786035,3004,102,3,Malawi,change in wife reported,"change, no controls",NA,NA,NA
+w2m,-0.1580521456704623,0.037533194906298806,3004,102,3,Malawi,change in wife reported,"change, no controls",NA,NA,NA
+m2w,-0.11391879985830186,0.03609017473266491,3004,102,3,Malawi,change in husband reported,"change, no controls",NA,NA,NA
+w2m,0.015107599010226647,0.04337457876817792,3004,102,3,Malawi,change in husband reported,"change, no controls",NA,NA,NA
+m2w,-0.007291268011053028,0.02784971096602724,3004,102,3,Malawi,change in anyone reported,"change, no controls",NA,NA,NA
+w2m,-0.051620020347227354,0.040742675146551575,3004,102,3,Malawi,change in anyone reported,"change, no controls",NA,NA,NA
+m2w,0.16260135407562623,0.04864278154808436,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+w2m,-0.1714905143830886,0.05685233930215198,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+d_wmgr,-0.04568818749473139,0.05078011147085165,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+d_hmgr,-0.20809362134274387,0.0625133151302378,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+d_nad,-6.701426873240877e-4,0.02326105185630899,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+d_away,0.08917259839788094,0.10284111276733725,3002,102,3,Malawi,change in wife minus husband,"change, household controls",NA,NA,NA
+m2w,0.05923992590481992,0.033626904220385334,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+w2m,-0.14808836467783532,0.03926662085065369,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+d_wmgr,0.03729053354953104,0.054487819844440094,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+d_hmgr,-0.07796595037482229,0.052589755575880005,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+d_nad,0.018745302215091356,0.01899198428358458,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+d_away,-0.05619621399486661,0.07073839985389489,3002,102,3,Malawi,change in wife reported,"change, household controls",NA,NA,NA
+m2w,-0.10336142817080604,0.035530045271821215,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+w2m,0.02340214970525304,0.04304577435080404,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+d_wmgr,0.08297872104426275,0.03997910017365209,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+d_hmgr,0.13012767096792155,0.05691567888170201,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+d_nad,0.019415444902415403,0.01418584075955775,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+d_away,-0.14536881239274735,0.07622870365274245,3002,102,3,Malawi,change in husband reported,"change, household controls",NA,NA,NA
+m2w,-0.004084109514862249,0.027378684217353278,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+w2m,-0.0438061334872889,0.04183921779587665,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+d_wmgr,0.05504509132267527,0.047387807616440986,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+d_hmgr,0.027848886352013942,0.05642996508418753,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+d_nad,0.029522418245995614,0.015425819659311116,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+d_away,-0.08215281277604414,0.06654755515234101,3002,102,3,Malawi,change in anyone reported,"change, household controls",NA,NA,NA
+m2w,0.18917333935625716,0.04803889423601645,1628,102,3,Malawi,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+w2m,-0.22590397763049888,0.06503771562313247,1376,101,3,Malawi,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+resp_female,0.10021896866617469,0.019569331463479608,2841,504,504,Uganda,wife minus husband,across households,2881,747,288
+resp_female,-0.04625078382526633,0.02451623126350402,2841,504,504,Uganda,anyone reported,across households,2881,747,288
+resp_female,0.04779468703987302,0.022233263435866187,1494,344,747,Uganda,wife minus husband,within households,2881,747,288
+resp_female,-0.03828388709936749,0.023682059515895783,1494,344,747,Uganda,anyone reported,within households,2881,747,288
+resp_female,-2.996895222938921e-4,0.018569883148552145,1494,344,747,Uganda,wife reported,within households,2881,747,288
+resp_female,-0.048094376562166884,0.02231988509650164,1494,344,747,Uganda,husband reported,within households,2881,747,288
+m2w,0.0960371556417022,0.05310529438863804,747,172,1,Uganda,change in wife minus husband,"change, no controls",NA,NA,NA
+w2m,0.001471104595707353,0.051464986371104096,747,172,1,Uganda,change in wife minus husband,"change, no controls",NA,NA,NA
+m2w,-0.008134983850233084,0.04417683619688509,747,172,1,Uganda,change in wife reported,"change, no controls",NA,NA,NA
+w2m,-0.0287464422258208,0.04814172829039214,747,172,1,Uganda,change in wife reported,"change, no controls",NA,NA,NA
+m2w,-0.10417213949193478,0.053832074098508174,747,172,1,Uganda,change in husband reported,"change, no controls",NA,NA,NA
+w2m,-0.030217546821528066,0.05580317217297713,747,172,1,Uganda,change in husband reported,"change, no controls",NA,NA,NA
+m2w,-0.10573850947853737,0.05880454231263868,747,172,1,Uganda,change in anyone reported,"change, no controls",NA,NA,NA
+w2m,-0.04601093010168642,0.054071141523340666,747,172,1,Uganda,change in anyone reported,"change, no controls",NA,NA,NA
+m2w,0.09475576579799297,0.05293877713066953,747,172,1,Uganda,change in wife minus husband,"change, household controls",NA,NA,NA
+w2m,-1.1364185242194352e-4,0.051108606675319634,747,172,1,Uganda,change in wife minus husband,"change, household controls",NA,NA,NA
+d_wmgr,-0.0693629784160937,0.05489250866678261,747,172,1,Uganda,change in wife minus husband,"change, household controls",NA,NA,NA
+d_hmgr,-0.05932684286415933,0.050334912111227335,747,172,1,Uganda,change in wife minus husband,"change, household controls",NA,NA,NA
+d_nad,-0.005915795825360453,0.012956388440226103,747,172,1,Uganda,change in wife minus husband,"change, household controls",NA,NA,NA
+m2w,-0.00361268303504633,0.04331856750461697,747,172,1,Uganda,change in wife reported,"change, household controls",NA,NA,NA
+w2m,-0.03456513314896657,0.04749674901734264,747,172,1,Uganda,change in wife reported,"change, household controls",NA,NA,NA
+d_wmgr,-0.0547130675359335,0.04478654325580055,747,172,1,Uganda,change in wife reported,"change, household controls",NA,NA,NA
+d_hmgr,0.005989618825290858,0.04946945805262509,747,172,1,Uganda,change in wife reported,"change, household controls",NA,NA,NA
+d_nad,0.02508680587739672,0.01153202745015345,747,172,1,Uganda,change in wife reported,"change, household controls",NA,NA,NA
+m2w,-0.09836844883303944,0.05316521126030313,747,172,1,Uganda,change in husband reported,"change, household controls",NA,NA,NA
+w2m,-0.03445149129654468,0.05390439344481712,747,172,1,Uganda,change in husband reported,"change, household controls",NA,NA,NA
+d_wmgr,0.014649910880160223,0.055211878568454345,747,172,1,Uganda,change in husband reported,"change, household controls",NA,NA,NA
+d_hmgr,0.06531646168945014,0.03531205571030075,747,172,1,Uganda,change in husband reported,"change, household controls",NA,NA,NA
+d_nad,0.03100260170275719,0.011919467708453303,747,172,1,Uganda,change in husband reported,"change, household controls",NA,NA,NA
+m2w,-0.09803606690531212,0.05722021705503127,747,172,1,Uganda,change in anyone reported,"change, household controls",NA,NA,NA
+w2m,-0.04870602788654163,0.05325443063528511,747,172,1,Uganda,change in anyone reported,"change, household controls",NA,NA,NA
+d_wmgr,-0.02255917216899547,0.05778461970031413,747,172,1,Uganda,change in anyone reported,"change, household controls",NA,NA,NA
+d_hmgr,0.022360957997346227,0.05181281836762503,747,172,1,Uganda,change in anyone reported,"change, household controls",NA,NA,NA
+d_nad,0.04222467145041695,0.013018038919572863,747,172,1,Uganda,change in anyone reported,"change, household controls",NA,NA,NA
+m2w,0.09175599032540592,0.055358708252332446,419,152,1,Uganda,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+w2m,0.007030148870490081,0.055936044834747026,328,147,1,Uganda,change in wife minus husband,"change, same first-round respondent sex",NA,NA,NA
+m2w,0.1650926477245172,0.04974502486120035,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+w2m,-0.16763440912517671,0.056779306293618825,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_wmgr,-0.03977418582257672,0.052003430544364064,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_hmgr,-0.20656371091482886,0.06642270996790497,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_nad,0.001921239819982117,0.02354910395310378,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_away,0.09428478889446935,0.10385123764450908,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_wd,-0.0010841710137367362,6.261452734976727e-4,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+d_hd,1.4197824949403604e-4,7.174505734470107e-4,3002,102,3,Malawi,change in wife minus husband,"change, household and labour controls",NA,NA,NA
+m2w,0.05797904691470293,0.034528033399993205,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+w2m,-0.14598162302663378,0.03919767423960711,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_wmgr,0.040995264936229056,0.05523647320590874,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_hmgr,-0.07268815196519027,0.05263772068329981,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_nad,0.020697199391054424,0.019195859578060994,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_away,-0.055595897598552685,0.0700769340215574,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_wd,-5.922578570693618e-4,4.082468285766975e-4,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+d_hd,-2.153231563292343e-4,4.2201306425074155e-4,3002,102,3,Malawi,change in wife reported,"change, household and labour controls",NA,NA,NA
+m2w,-0.10711360080981396,0.035856600032695564,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+w2m,0.021652786098543046,0.04256686518106713,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_wmgr,0.0807694507588056,0.039620594630367593,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_hmgr,0.13387555894963868,0.058787404431259904,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_nad,0.018775959571072323,0.014112550399565995,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_away,-0.14988068649302203,0.07740961634482316,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_wd,4.919131566673768e-4,4.7311508854612115e-4,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+d_hd,-3.5730140582327085e-4,4.6691178258551573e-4,3002,102,3,Malawi,change in husband reported,"change, household and labour controls",NA,NA,NA
+m2w,-0.009751309918991107,0.027989107136862274,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+w2m,-0.045584696331367504,0.04153927642929908,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_wmgr,0.053133596173192445,0.047156563002568035,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_hmgr,0.03479752879119704,0.05639863958036609,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_nad,0.02925102533953265,0.015246288459674441,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_away,-0.08828910085588774,0.06729894953212327,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_wd,5.001714118741784e-4,4.861583190896277e-4,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+d_hd,-5.701904625766538e-4,4.273411263772324e-4,3002,102,3,Malawi,change in anyone reported,"change, household and labour controls",NA,NA,NA
+m2w,0.052927238676386754,0.012187623196825073,2934,102,3,Malawi,change in wife share of couple farm labour,"change, no controls",NA,NA,NA
+w2m,-0.018213063267751375,0.018827369884113605,2934,102,3,Malawi,change in wife share of couple farm labour,"change, no controls",NA,NA,NA
+m2w,0.11358023563232589,0.05223173271800159,2953,519,4,Nigeria and Uganda,change in wife minus husband,"change, no controls, pooled",NA,NA,NA
+w2m,-0.043492641398776906,0.03539899652054002,2953,519,4,Nigeria and Uganda,change in wife minus husband,"change, no controls, pooled",NA,NA,NA
+m2w,0.05458658688140579,0.04233200481227989,2953,519,4,Nigeria and Uganda,change in wife reported,"change, no controls, pooled",NA,NA,NA
+w2m,0.03331086744534964,0.028070459056061113,2953,519,4,Nigeria and Uganda,change in wife reported,"change, no controls, pooled",NA,NA,NA
+m2w,-0.05899364875092009,0.04991893350455887,2953,519,4,Nigeria and Uganda,change in husband reported,"change, no controls, pooled",NA,NA,NA
+w2m,0.07680350884412578,0.03679604619644176,2953,519,4,Nigeria and Uganda,change in husband reported,"change, no controls, pooled",NA,NA,NA
+m2w,-0.020797092187675725,0.05259822133304275,2953,519,4,Nigeria and Uganda,change in anyone reported,"change, no controls, pooled",NA,NA,NA
+w2m,0.07838272737463205,0.03931269700973272,2953,519,4,Nigeria and Uganda,change in anyone reported,"change, no controls, pooled",NA,NA,NA
+switch_to_woman,0.08599440771232213,0.03753340484080512,2206,347,3,Nigeria,change in wife minus husband,"change, symmetric",NA,NA,NA
+switch_to_woman,0.17536324230760916,0.03682737235766554,3004,102,3,Malawi,change in wife minus husband,"change, symmetric",NA,NA,NA
+switch_to_woman,0.05012527285219815,0.033961060295587556,747,172,1,Uganda,change in wife minus husband,"change, symmetric",NA,NA,NA
+switch_to_woman,0.07773437068630912,0.02980012996362705,2953,519,4,Nigeria and Uganda,change in wife minus husband,"change, symmetric",NA,NA,NA
+m2w_next,0.03853130704812839,0.0680720651628919,2539,100,2,Malawi,change in wife minus husband before the switch,"placebo, next-round switch",NA,NA,NA
+w2m_next,0.003408896924701749,0.05602013328684875,2539,100,2,Malawi,change in wife minus husband before the switch,"placebo, next-round switch",NA,NA,NA
+switch,0.15733239094181214,0.05247131871157003,2206,347,3,Nigeria,before-switch wife_mgr,"balance, switching vs other households",NA,NA,NA
+switch,0.0013353455041438494,0.028277862599969734,2206,347,3,Nigeria,before-switch head_mgr,"balance, switching vs other households",NA,NA,NA
+switch,-0.517407521322037,0.10843655418541354,2206,347,3,Nigeria,before-switch nadult,"balance, switching vs other households",NA,NA,NA
+switch,0.17644811997687926,0.04243653782365549,2206,347,3,Nigeria,before-switch D,"balance, switching vs other households",NA,NA,NA
+switch,0.0064307216252622226,0.017455135831396195,3004,102,3,Malawi,before-switch wife_mgr,"balance, switching vs other households",NA,NA,NA
+switch,0.01399771045651657,0.011289486881048923,3004,102,3,Malawi,before-switch head_mgr,"balance, switching vs other households",NA,NA,NA
+switch,0.05226538295554437,0.06553162028335335,3004,102,3,Malawi,before-switch nadult,"balance, switching vs other households",NA,NA,NA
+switch,-0.012601871658825635,0.008902309525825065,3003,102,3,Malawi,before-switch head_away,"balance, switching vs other households",NA,NA,NA
+switch,-0.03685046346146421,0.036276561076400995,3004,102,3,Malawi,before-switch D,"balance, switching vs other households",NA,NA,NA
+switch,0.04815609567827646,0.024807132536686777,747,172,1,Uganda,before-switch wife_mgr,"balance, switching vs other households",NA,NA,NA
+switch,0.006394373123480626,0.022382516466983027,747,172,1,Uganda,before-switch head_mgr,"balance, switching vs other households",NA,NA,NA
+switch,-0.01749372702093475,0.15326674525436693,747,172,1,Uganda,before-switch nadult,"balance, switching vs other households",NA,NA,NA
+switch,-0.04757365243134538,0.03097384167612168,747,172,1,Uganda,before-switch D,"balance, switching vs other households",NA,NA,NA
